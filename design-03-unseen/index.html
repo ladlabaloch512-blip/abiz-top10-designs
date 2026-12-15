@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABIZ Global Services - Websites, Stores and Apps That Scale</title>
+<meta name="description" content="ABIZ Global Services builds websites, online stores and apps, with brand identity, AI automation, SEO and social media marketing.">
+<link rel="icon" href="../assets/logo-white.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone@7.26.4/babel.min.js"></script>
+<style>
+:root{--navy:#0A1F3C;--navy2:#0d2749;--panel:#112e55;--panel2:#16365f;--cyan:#19C2E6;--cyan2:#7fdcf2;--ink:#ffffff;--mut:#b9cbe2;--mut2:#8fa8c6}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',system-ui,sans-serif;background:var(--navy);color:var(--ink);overflow-x:hidden;line-height:1.6}
+::-webkit-scrollbar{width:11px}::-webkit-scrollbar-track{background:#07172e}::-webkit-scrollbar-thumb{background:linear-gradient(#19C2E6,#0e5f86);border-radius:8px;border:2px solid #07172e}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1240px,92%);margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--cyan);color:#04263a;font-weight:700;font-size:16px;padding:15px 30px;border-radius:12px;border:0;cursor:pointer;transition:transform .25s,background .25s,box-shadow .25s;min-height:52px}
+.btn:hover{background:#4fd2ef;transform:translateY(-2px);box-shadow:0 14px 34px rgba(25,194,230,.35)}
+h2{font-size:clamp(32px,4.4vw,52px);line-height:1.12;font-weight:700;letter-spacing:-.5px}
+.lead{color:var(--mut);font-size:18px;max-width:680px;margin-top:16px}
+section{padding:96px 0;position:relative}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:60;background:rgba(10,31,60,.86);backdrop-filter:blur(14px);border-bottom:1px solid rgba(127,220,242,.14)}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:24px;height:76px}
+.logo img{height:38px;width:auto}
+nav.main{display:flex;gap:36px;font-size:16px;font-weight:500}
+nav.main a{color:#e8f2fd;padding:10px 2px;transition:color .2s}
+nav.main a:hover,nav.main a.on{color:var(--cyan)}
+.hcta{padding:12px 24px;min-height:48px;font-size:15px}
+.burger{display:none;background:var(--panel);border:0;border-radius:10px;width:48px;height:48px;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.burger span{display:block;width:24px;height:3px;border-radius:3px;background:#fff;transition:.3s}
+.drawer{position:fixed;inset:76px 0 auto 0;z-index:59;background:#0c2547;padding:14px 4% 26px;transform:translateY(-115%);transition:transform .4s ease;box-shadow:0 30px 50px rgba(0,0,0,.4)}
+.drawer.open{transform:none}
+.drawer a{display:block;padding:15px 8px;font-size:18px;font-weight:600;border-bottom:1px solid rgba(255,255,255,.08)}
+.drawer .btn{width:100%;margin-top:18px}
+
+/* hero : soft 3D arches and stairs world */
+.hero{padding:150px 0 0;overflow:hidden;background:radial-gradient(900px 560px at 82% 8%,rgba(25,194,230,.30),transparent 62%),radial-gradient(760px 520px at 6% 88%,rgba(25,194,230,.16),transparent 60%),linear-gradient(180deg,#0A1F3C 0%,#0b2447 58%,#0A1F3C 100%)}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:30px;align-items:center}
+.hero h1{font-size:clamp(42px,5.4vw,72px);line-height:1.08;font-weight:700;letter-spacing:-1px}
+.hero h1 em{font-style:normal;color:var(--cyan)}
+.hero p{color:var(--mut);font-size:19px;margin:26px 0 34px;max-width:540px}
+.hero-note{margin-top:22px;color:var(--mut2);font-size:15px}
+.hero-note b{color:#fff}
+.scene{position:relative;height:560px;perspective:1100px}
+.glow{position:absolute;inset:6% 2% 18% 8%;background:radial-gradient(closest-side,rgba(127,220,242,.5),rgba(25,194,230,.14) 58%,transparent 75%);filter:blur(10px)}
+.arch{position:absolute;bottom:118px;border-radius:999px 999px 10px 10px;background:linear-gradient(180deg,#dff6fd 0%,#9fdcf2 42%,#4d93bd 78%,#2b5f8c 100%);box-shadow:inset -22px 0 34px rgba(10,31,60,.35),inset 14px 0 26px rgba(255,255,255,.55),0 30px 50px rgba(0,0,0,.35);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.arch::after{content:"";position:absolute;inset:9% 13% 0;border-radius:999px 999px 8px 8px;background:linear-gradient(180deg,#f4fcff,#b7e7f7 55%,#6db4d4);box-shadow:inset 0 18px 30px rgba(255,255,255,.8),inset -14px 0 24px rgba(10,31,60,.22)}
+.a1{left:2%;width:128px;height:300px;opacity:.92}
+.a2{left:27%;width:168px;height:430px}
+.a3{right:4%;width:150px;height:382px}
+.a4{left:44%;width:96px;height:224px;opacity:.95}
+.stairs{position:absolute;right:6%;bottom:104px;width:270px;height:210px;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.step{position:absolute;right:0;height:26px;background:linear-gradient(180deg,#cdeffb,#7cc3df 55%,#3d7ca6);border-radius:4px;box-shadow:0 10px 18px rgba(0,0,0,.28),inset 0 3px 0 rgba(255,255,255,.75)}
+.floor{position:absolute;left:-6%;right:-8%;bottom:0;height:122px;background:linear-gradient(180deg,rgba(159,220,242,.42),rgba(25,194,230,.10) 45%,rgba(10,31,60,0));transform:rotateX(58deg);transform-origin:top;border-top:2px solid rgba(190,240,253,.65)}
+.refl{position:absolute;bottom:0;left:8%;right:6%;height:104px;background:radial-gradient(240px 70px at 30% 0%,rgba(190,240,253,.5),transparent 70%),radial-gradient(260px 80px at 76% 0%,rgba(127,220,242,.45),transparent 70%);filter:blur(6px)}
+.orb{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 28%,#ffffff,#a9e6f7 42%,#2d7fab 88%);box-shadow:0 18px 34px rgba(0,0,0,.3);animation:float 6s ease-in-out infinite}
+.o1{width:54px;height:54px;left:16%;top:8%}
+.o2{width:30px;height:30px;right:14%;top:16%;animation-delay:-2s}
+.o3{width:20px;height:20px;left:52%;top:4%;animation-delay:-4s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-20px)}}
+.hero-fade{height:70px;background:linear-gradient(180deg,transparent,var(--navy))}
+
+/* work */
+.work-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:48px}
+.work{background:var(--panel);border-radius:18px;overflow:hidden;transition:transform .35s,background .35s;display:block}
+.work:hover{transform:translateY(-8px);background:var(--panel2)}
+.work .ph{height:190px;overflow:hidden;background:#dceef7}
+.work .ph img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .6s}
+.work:hover .ph img{transform:scale(1.06)}
+.work .tx{padding:20px 22px 24px}
+.work h3{font-size:19px;margin-bottom:6px}
+.work p{color:var(--mut);font-size:15px;line-height:1.55}
+
+/* services */
+.svc{background:linear-gradient(180deg,var(--navy),#0c2547 55%,var(--navy))}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
+.card{background:var(--panel);border-radius:18px;padding:32px 30px;transition:transform .35s,background .35s}
+.card:hover{transform:translateY(-6px);background:var(--panel2)}
+.ic{width:56px;height:56px;border-radius:16px;background:linear-gradient(140deg,var(--cyan),#0e7ba6);display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+.ic svg{width:28px;height:28px;stroke:#04263a;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:20px;margin-bottom:10px}
+.card p{color:var(--mut);font-size:15.5px}
+
+/* process + team */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:48px}
+.stepc{background:var(--panel);border-radius:18px;padding:30px 26px}
+.stepc .n{font-size:44px;font-weight:800;color:var(--cyan);line-height:1;margin-bottom:16px}
+.stepc h3{font-size:19px;margin-bottom:8px}
+.stepc p{color:var(--mut);font-size:15px}
+.team{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:26px}
+.person{display:flex;gap:24px;align-items:center;background:var(--panel);border-radius:18px;padding:26px}
+.person .ava{width:118px;height:118px;border-radius:16px;flex:none;background:linear-gradient(140deg,var(--cyan),#0e7ba6);display:flex;align-items:center;justify-content:center;font-size:40px;font-weight:800;color:#04263a}
+.person h3{font-size:21px}
+.person .role{color:var(--cyan);font-weight:600;font-size:15px;margin:3px 0 8px}
+.person p{color:var(--mut);font-size:15px}
+
+/* reviews */
+.rate{display:grid;grid-template-columns:.9fr 1.1fr;gap:22px;margin-top:48px;align-items:stretch}
+.ratebox{background:linear-gradient(150deg,#0e7ba6,#0d3a66);border-radius:20px;padding:42px 38px;display:flex;flex-direction:column;justify-content:center}
+.ratebox .big{font-size:76px;font-weight:800;line-height:1}
+.stars{color:#ffd166;font-size:30px;letter-spacing:5px;margin:14px 0 10px}
+.ratebox p{color:#dff4fc;font-size:17px}
+.themes{display:grid;gap:22px}
+.theme{background:var(--panel);border-radius:18px;padding:26px 30px}
+.theme h3{font-size:18px;margin-bottom:6px}
+.theme p{color:var(--mut);font-size:15.5px}
+
+/* pricing */
+.price-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:48px}
+.plan{background:var(--panel);border-radius:20px;padding:40px 38px}
+.plan.hot{background:linear-gradient(155deg,#0e7ba6,#0d3a66)}
+.plan h3{font-size:22px}
+.plan .amt{font-size:56px;font-weight:800;line-height:1.1;margin:16px 0 4px}
+.plan .per{color:var(--mut);margin-bottom:24px}
+.plan.hot .per{color:#dff4fc}
+.plan ul{list-style:none;margin-bottom:32px}
+.plan li{padding:9px 0 9px 32px;position:relative;color:#e6f1fc;font-size:16px}
+.plan li::before{content:"";position:absolute;left:2px;top:16px;width:16px;height:9px;border-left:3px solid var(--cyan);border-bottom:3px solid var(--cyan);transform:rotate(-45deg)}
+.plan.hot li::before{border-color:#fff}
+.plan .btn{width:100%}
+.plan.hot .btn{background:#fff;color:#0A1F3C}
+
+/* faq + cta + footer */
+.faq{max-width:860px;margin:44px auto 0}
+.q{background:var(--panel);border-radius:16px;margin-bottom:14px;overflow:hidden}
+.q button{width:100%;background:none;border:0;color:#fff;font-family:inherit;font-size:17.5px;font-weight:600;text-align:left;padding:24px 28px;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;min-height:56px}
+.q .pm{color:var(--cyan);font-size:28px;font-weight:600;flex:none;line-height:1}
+.q .ans{max-height:0;overflow:hidden;transition:max-height .45s ease}
+.q .ans p{padding:0 28px 26px;color:var(--mut);font-size:16px}
+.q.open .ans{max-height:280px}
+.cta{background:radial-gradient(720px 360px at 50% 0%,rgba(25,194,230,.35),transparent 65%),linear-gradient(160deg,#0e3a66,#0A1F3C);border-radius:26px;padding:72px 8%;text-align:center}
+.cta p{color:var(--mut);font-size:18px;margin:18px auto 34px;max-width:600px}
+footer{background:#07172e;padding:64px 0 34px}
+.fgrid{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap}
+.fgrid .logo img{height:42px}
+.fgrid p{color:var(--mut2);font-size:15px;max-width:340px;margin-top:16px}
+.fcol h4{font-size:16px;margin-bottom:16px}
+.fcol a{display:block;color:var(--mut);padding:6px 0;font-size:15px}
+.fcol a:hover{color:var(--cyan)}
+.fbot{border-top:1px solid rgba(255,255,255,.09);margin-top:46px;padding-top:24px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;color:var(--mut2);font-size:14.5px}
+.fbot a{color:var(--cyan2);font-weight:600}
+
+@media(max-width:1020px){
+ .work-grid{grid-template-columns:1fr 1fr}.svc-grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}
+ nav.main{display:none}.burger{display:flex}.hcta{display:none}
+ .hero-grid{grid-template-columns:1fr}.scene{height:460px;margin-top:10px}
+ .rate,.price-grid,.team{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+ section{padding:68px 0}.hero{padding-top:118px}
+ .hero h1{font-size:40px}.hero p{font-size:17px}
+ .scene{height:380px}.a1{width:84px;height:210px}.a2{width:112px;height:300px}.a3{width:100px;height:262px}.a4{width:66px;height:160px}
+ .arch{bottom:92px}.stairs{width:180px;bottom:82px}.floor{height:96px}
+ .work-grid,.svc-grid,.steps{grid-template-columns:1fr}
+ .work .ph{height:210px}
+ .person{flex-direction:column;align-items:flex-start}
+ .plan,.ratebox{padding:32px 26px}.plan .amt{font-size:46px}
+ .logo img{height:32px}
+}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script type="text/babel" data-presets="react">
+const {useState,useEffect,useRef} = React;
+
+const NAV = [["Home","#home"],["Services","#services"],["About","#about"],["Portfolio","#work"],["Blog","#faq"],["Contact","#contact"]];
+const WORK = [
+ {img:"../assets/dclinics.jpg",name:"DClinics",text:"Clinic management platform with patient records, billing and daily operations in one place."},
+ {img:"../assets/pukhtoon.jpg",name:"Pukhtoon Education",text:"Education platform for IELTS preparation, with structured lessons and mock tests."},
+ {img:"../assets/mdcat.jpg",name:"MDCAT Prep Master App",text:"Exam preparation app with practice questions and progress tracking for students."},
+ {img:"../assets/verone.jpg",name:"Verone",text:"Online store with a clean product catalogue and a simple path from browsing to checkout."}
+];
+const ICONS = {
+ web:<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M7 21h10"/></svg>,
+ brand:<svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/><path d="M12 10l4 9H8z"/></svg>,
+ ai:<svg viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 8V4M9 13h.01M15 13h.01M9 17h6"/></svg>,
+ seo:<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8 14v-3M11 14V8M14 14v-5"/></svg>,
+ social:<svg viewBox="0 0 24 24"><path d="M4 11v3l11 5V6z"/><path d="M15 9a4 4 0 0 1 0 6M7 14v6"/></svg>,
+ app:<svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+};
+const SERVICES = [
+ ["web","Custom Web Development","Fast, secure websites and online stores built around your business, easy for you to update and easy for customers to buy from."],
+ ["brand","Brand Identity Design","Logo, colours and a complete visual identity that makes your business look established and trustworthy from day one."],
+ ["ai","AI and Automation","Chatbots, automatic replies and connected tools that save your team hours of repeated manual work every week."],
+ ["seo","SEO and Growth","Technical SEO, content structure and local search setup so the right customers find you on Google and AI search."],
+ ["social","Social Media Marketing","Planned content and campaigns for Facebook, Instagram and LinkedIn that turn followers into enquiries."],
+ ["app","Software and App Development","Custom software and mobile apps for bookings, learning, clinics, stores and internal business systems."]
+];
+const STEPS = [
+ ["01","Understand","We start with your business, your customers and what the website or app must achieve."],
+ ["02","Design","You see the design direction first and approve it before we build the full product."],
+ ["03","Build","We develop, load your real content and test everything on phone, tablet and desktop."],
+ ["04","Grow","After launch we support SEO, ads, automation and improvements that bring more sales."]
+];
+const FAQS = [
+ ["How much does a website cost?","Websites start from $499 as a one-time payment. If that does not suit your cash flow, monthly plans start from $89 per month. You get a clear quote for your exact project before any work begins."],
+ ["How long will my project take?","A standard business website is usually ready within two to three weeks once content is with us. Stores, custom software and apps take longer, and we agree the timeline with you before starting."],
+ ["Can I update the website myself?","Yes. Every website comes with an admin panel for your products, prices, pages and settings, plus a walkthrough so your team can manage daily updates without a developer."],
+ ["Do you also handle marketing after launch?","Yes. SEO, social media marketing, Meta ads and AI automation are part of our services, so the same team that builds your website can help it bring customers."],
+ ["How do we start?","Send us a message about your business and what you want to build. We reply with questions, a clear plan and a fixed quote. No obligation."]
+];
+
+function useReveal(){
+ useEffect(()=>{
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  return ()=>io.disconnect();
+ },[]);
+}
+
+function Header(){
+ const [open,setOpen]=useState(false);
+ return (<React.Fragment>
+  <header><div className="wrap hbar">
+   <a className="logo" href="#home" aria-label="ABIZ Global Services home"><img src="../assets/logo-white.png" alt="ABIZ Global Services"/></a>
+   <nav className="main">{NAV.map((n,i)=><a key={n[0]} className={i===0?"on":""} href={n[1]}>{n[0]}</a>)}</nav>
+   <a className="btn hcta" href="#contact">Grow My Business</a>
+   <button className="burger" aria-label="Open menu" onClick={()=>setOpen(!open)}><span></span><span></span><span></span></button>
+  </div></header>
+  <div className={"drawer"+(open?" open":"")}>
+   {NAV.map(n=><a key={n[0]} href={n[1]} onClick={()=>setOpen(false)}>{n[0]}</a>)}
+   <a className="btn" href="#contact" onClick={()=>setOpen(false)}>Grow My Business</a>
+  </div>
+ </React.Fragment>);
+}
+
+function Scene(){
+ const ref=useRef(null);
+ const [p,setP]=useState({x:0,y:0,s:0});
+ useEffect(()=>{
+  const onScroll=()=>setP(v=>({...v,s:Math.min(window.scrollY,700)}));
+  window.addEventListener('scroll',onScroll,{passive:true});
+  return ()=>window.removeEventListener('scroll',onScroll);
+ },[]);
+ const move=e=>{
+  const r=ref.current.getBoundingClientRect();
+  setP(v=>({...v,x:((e.clientX-r.left)/r.width-.5)*2,y:((e.clientY-r.top)/r.height-.5)*2}));
+ };
+ const t=(fx,fy)=>({transform:`translate3d(${p.x*fx}px,${p.y*fy - p.s*0.04}px,0)`});
+ const steps=[0,1,2,3,4,5,6].map(i=>(
+  <div key={i} className="step" style={{bottom:i*26,width:270-i*34,opacity:1-i*0.05}}></div>
+ ));
+ return (
+  <div className="scene" ref={ref} onMouseMove={move} onMouseLeave={()=>setP(v=>({...v,x:0,y:0}))} aria-hidden="true">
+   <div className="glow"></div>
+   <div className="arch a1" style={t(-10,-6)}></div>
+   <div className="arch a2" style={t(-20,-12)}></div>
+   <div className="arch a4" style={t(-28,-16)}></div>
+   <div className="arch a3" style={t(-14,-9)}></div>
+   <div className="stairs" style={t(16,-8)}>{steps}</div>
+   <div className="orb o1"></div><div className="orb o2"></div><div className="orb o3"></div>
+   <div className="floor"></div><div className="refl"></div>
+  </div>
+ );
+}
+
+function Hero(){
+ return (<section className="hero" id="home"><div className="wrap">
+  <div className="hero-grid">
+   <div>
+    <h1>We Build Websites, Stores and Apps <em>That Scale</em></h1>
+    <p>Engineering digital products, custom web experiences, and scalable e-commerce solutions for forward-thinking brands.</p>
+    <a className="btn" href="#contact">Grow My Business</a>
+    <div className="hero-note">Websites from <b>$499</b> &nbsp;·&nbsp; Monthly plans from <b>$89</b> &nbsp;·&nbsp; Rated <b>4.4 out of 5</b> on Trustpilot</div>
+   </div>
+   <Scene/>
+  </div>
+ </div><div className="hero-fade"></div></section>);
+}
+
+function Work(){
+ return (<section id="work"><div className="wrap">
+  <h2 className="reveal">Selected Work</h2>
+  <p className="lead reveal">Real products we have designed and built for clinics, education, exam preparation and retail.</p>
+  <div className="work-grid">
+   {WORK.map(w=>(
+    <a className="work reveal" href="#contact" key={w.name}>
+     <div className="ph"><img src={w.img} alt={w.name+" project by ABIZ Global Services"} loading="lazy"/></div>
+     <div className="tx"><h3>{w.name}</h3><p>{w.text}</p></div>
+    </a>))}
+  </div>
+ </div></section>);
+}
+
+function Services(){
+ return (<section className="svc" id="services"><div className="wrap">
+  <h2 className="reveal">Services</h2>
+  <p className="lead reveal">Everything your business needs online, under one roof, from the first logo to daily marketing.</p>
+  <div className="svc-grid">
+   {SERVICES.map(s=>(
+    <div className="card reveal" key={s[1]}>
+     <div className="ic">{ICONS[s[0]]}</div><h3>{s[1]}</h3><p>{s[2]}</p>
+    </div>))}
+  </div>
+ </div></section>);
+}
+
+function ProcessAbout(){
+ return (<section id="about"><div className="wrap">
+  <h2 className="reveal">How We Work</h2>
+  <p className="lead reveal">A calm, clear process. You approve the design before we build, and you always know what happens next.</p>
+  <div className="steps">
+   {STEPS.map(s=>(
+    <div className="stepc reveal" key={s[0]}><div className="n">{s[0]}</div><h3>{s[1]}</h3><p>{s[2]}</p></div>))}
+  </div>
+  <div className="team">
+   <div className="person reveal"><div className="ava" aria-hidden="true">WA</div>
+    <div><h3>Wafa Abbas</h3><div className="role">CEO and Co-Founder</div>
+    <p>Leads client strategy and makes sure every project is planned around real business growth.</p></div></div>
+   <div className="person reveal"><div className="ava" aria-hidden="true">IH</div>
+    <div><h3>Ibrar Ul Hassan</h3><div className="role">CTO and Co-Founder</div>
+    <p>Leads design and development, building fast websites, stores, software and apps.</p></div></div>
+  </div>
+ </div></section>);
+}
+
+function Reviews(){
+ const themes=[
+  ["Clear communication","Clients know the plan, the price and the next step before work starts, with updates in plain language."],
+  ["Design they are proud to share","Clean, modern websites and stores that make a small business look established and trustworthy."],
+  ["Support after launch","Help with updates, SEO, ads and automation continues after the website goes live."]
+ ];
+ return (<section className="svc" id="reviews"><div className="wrap">
+  <h2 className="reveal">What Clients Say</h2>
+  <div className="rate">
+   <div className="ratebox reveal">
+    <div className="big">4.4<span style={{fontSize:34}}>/5</span></div>
+    <div className="stars" aria-label="Rated 4.4 out of 5">★★★★★</div>
+    <p>Rated 4.4 out of 5 on Trustpilot by our clients.</p>
+   </div>
+   <div className="themes">
+    {themes.map(t=><div className="theme reveal" key={t[0]}><h3>{t[0]}</h3><p>{t[1]}</p></div>)}
+   </div>
+  </div>
+ </div></section>);
+}
+
+function Pricing(){
+ return (<section id="pricing"><div className="wrap">
+  <h2 className="reveal">Simple, Honest Pricing</h2>
+  <p className="lead reveal">Start with a one-time build, or spread the cost monthly. Either way, you get a clear quote before we begin.</p>
+  <div className="price-grid">
+   <div className="plan reveal">
+    <h3>Website Build</h3><div className="amt">from $499</div><div className="per">One-time payment</div>
+    <ul><li>Custom website or online store</li><li>Mobile friendly on every screen</li><li>Admin panel to update content and prices</li><li>Contact and WhatsApp enquiry setup</li><li>Basic SEO setup for Google</li></ul>
+    <a className="btn" href="#contact">Grow My Business</a>
+   </div>
+   <div className="plan hot reveal">
+    <h3>Monthly Growth Plan</h3><div className="amt">from $89</div><div className="per">Per month, no large upfront cost</div>
+    <ul><li>Website built and shown to you first</li><li>Hosting, updates and support included</li><li>Ongoing design and content improvements</li><li>SEO and social media support</li><li>AI automation added as you grow</li></ul>
+    <a className="btn" href="#contact">Grow My Business</a>
+   </div>
+  </div>
+ </div></section>);
+}
+
+function Faq(){
+ const [open,setOpen]=useState(0);
+ return (<section className="svc" id="faq"><div className="wrap">
+  <h2 className="reveal" style={{textAlign:"center"}}>Frequently Asked Questions</h2>
+  <div className="faq">
+   {FAQS.map((f,i)=>(
+    <div className={"q"+(open===i?" open":"")} key={f[0]}>
+     <button onClick={()=>setOpen(open===i?-1:i)} aria-expanded={open===i}>{f[0]}<span className="pm">{open===i?"−":"+"}</span></button>
+     <div className="ans"><p>{f[1]}</p></div>
+    </div>))}
+  </div>
+ </div></section>);
+}
+
+function CtaFooter(){
+ return (<React.Fragment>
+  <section id="contact" style={{paddingTop:20}}><div className="wrap">
+   <div className="cta reveal">
+    <h2>Ready to Grow Your Business Online?</h2>
+    <p>Tell us about your business and what you want to build. We will reply with a clear plan and a fixed quote.</p>
+    <a className="btn" href="mailto:contact@abizglobalservices.com">Grow My Business</a>
+   </div>
+  </div></section>
+  <footer><div className="wrap">
+   <div className="fgrid">
+    <div><a className="logo" href="#home"><img src="../assets/logo-white.png" alt="ABIZ Global Services"/></a>
+     <p>Web development, brand identity, AI automation, SEO and social media marketing for growing businesses.</p></div>
+    <div className="fcol"><h4>Services</h4>
+     <a href="#services">Custom Web Development</a><a href="#services">Brand Identity Design</a>
+     <a href="#services">AI and Automation</a><a href="#services">SEO and Growth</a></div>
+    <div className="fcol"><h4>Company</h4>
+     <a href="#about">About</a><a href="#work">Portfolio</a><a href="#pricing">Pricing</a><a href="#faq">Blog</a></div>
+    <div className="fcol"><h4>Contact</h4>
+     <a href="mailto:contact@abizglobalservices.com">contact@abizglobalservices.com</a>
+     <a href="#contact">Start a project</a></div>
+   </div>
+   <div className="fbot">
+    <span>© ABIZ Global Services. All rights reserved.</span>
+    <span>Crafted by <a href="https://abizglobalservices.com" target="_blank" rel="noopener">ABIZ Global Services</a></span>
+   </div>
+  </div></footer>
+ </React.Fragment>);
+}
+
+function App(){
+ useReveal();
+ return (<React.Fragment>
+  <Header/><Hero/><Work/><Services/><ProcessAbout/><Reviews/><Pricing/><Faq/><CtaFooter/>
+ </React.Fragment>);
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<App/>);
+</script>
+</body>
+</html>

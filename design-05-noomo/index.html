@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABIZ Global Services - Websites, Stores and Apps That Scale Your Business</title>
+<meta name="description" content="ABIZ Global Services builds websites, online stores, apps, brand identities and automation for growing businesses.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><polygon points=%2250,12 92,86 8,86%22 fill=%22%230B2A5B%22/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B2A5B;--deep:#071D40;--ink:#10233F;--cyan:#22C8EE;--cyan2:#46EDFF;--pale:#DCE6F4;--mist:#EEF3FA;--white:#fff;--mut:#52657F}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',system-ui,sans-serif;color:var(--ink);background:var(--white);overflow-x:hidden;line-height:1.6}
+::-webkit-scrollbar{width:11px}::-webkit-scrollbar-track{background:var(--mist)}::-webkit-scrollbar-thumb{background:var(--navy);border-radius:8px;border:2px solid var(--mist)}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:60;background:rgba(238,243,250,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(11,42,91,.1)}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.logo{display:flex;align-items:center;background:var(--navy);border-radius:14px;padding:9px 16px}
+.logo img{height:34px;width:auto}
+nav.desk{display:flex;gap:34px}
+nav.desk a{font-weight:500;font-size:15px;color:var(--ink);padding:10px 2px}
+nav.desk a:hover{color:#0A8FB8}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:13px 28px;border-radius:999px;background:var(--cyan);color:var(--deep);font-weight:700;font-size:15px;border:none;cursor:pointer;font-family:inherit;transition:transform .25s,background .25s}
+.btn:hover{background:var(--cyan2);transform:translateY(-2px)}
+.btn.navy{background:var(--navy);color:#fff}
+.btn.navy:hover{background:var(--deep)}
+.burger{display:none;width:48px;height:48px;border:none;border-radius:12px;background:var(--navy);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.burger span{display:block;width:22px;height:2.5px;background:#fff;border-radius:2px;transition:.3s}
+.drawer{display:none;background:var(--navy);padding:14px 28px 26px}
+.drawer a{display:block;color:#fff;font-weight:600;font-size:18px;padding:14px 4px;border-bottom:1px solid rgba(255,255,255,.14)}
+.drawer .btn{margin-top:18px;width:100%}
+/* hero */
+.hero{position:relative;background:linear-gradient(160deg,#E7EEF8 0%,var(--pale) 55%,#CBDDF2 100%);padding:168px 0 110px;overflow:hidden}
+#glass{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;z-index:2;pointer-events:none}
+.hero a{pointer-events:auto}
+.hero h1{font-size:clamp(44px,6.4vw,88px);line-height:1.06;font-weight:700;letter-spacing:-.02em;color:var(--deep);max-width:820px;text-transform:uppercase}
+.hero h1 .hl{color:#0A8FB8}
+.hero p{margin:30px 0 38px;font-size:19px;color:#33465F;max-width:520px}
+.hero .trust{margin-top:44px;display:flex;align-items:center;gap:14px;font-weight:600;color:var(--deep)}
+.stars{color:#0A8FB8;letter-spacing:3px;font-size:19px}
+.scrollnote{margin-top:46px;font-size:13px;font-weight:600;letter-spacing:.28em;color:var(--mut)}
+/* sections */
+section{padding:104px 0}
+h2{font-size:clamp(34px,4.4vw,56px);line-height:1.12;font-weight:700;letter-spacing:-.015em;color:var(--deep)}
+.lead{margin-top:16px;font-size:18px;color:var(--mut);max-width:640px}
+.reveal.in{animation:rise .8s ease both}
+@keyframes rise{from{opacity:.25;transform:translateY(26px)}to{opacity:1;transform:none}}
+/* work */
+.workgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:54px}
+.wcard{background:var(--mist);border-radius:22px;overflow:hidden;display:block;transition:transform .35s,box-shadow .35s}
+.wcard:hover{transform:translateY(-8px);box-shadow:0 26px 50px rgba(11,42,91,.18)}
+.wcard .ph{aspect-ratio:4/3;overflow:hidden;background:var(--pale)}
+.wcard img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s}
+.wcard:hover img{transform:scale(1.06)}
+.wcard .tx{padding:22px 22px 26px}
+.wcard h3{font-size:19px;color:var(--deep)}
+.wcard p{font-size:14.5px;color:var(--mut);margin-top:5px}
+/* services dark */
+.dark{background:var(--deep);color:#fff}
+.dark h2{color:#fff}
+.dark .lead{color:#A9BEDD}
+.svcgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:54px}
+.svc{background:#0E2C59;border-radius:22px;padding:34px 30px;transition:transform .35s,background .35s;display:block}
+.svc:hover{transform:translateY(-6px);background:#12366E}
+.svc .num{font-size:15px;font-weight:700;color:var(--cyan2);letter-spacing:.14em}
+.svc h3{font-size:22px;margin:16px 0 10px}
+.svc p{color:#B9CBE6;font-size:15.5px}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:54px}
+.step{background:var(--mist);border-radius:22px;padding:34px 28px}
+.step .n{width:52px;height:52px;border-radius:16px;background:var(--navy);color:var(--cyan2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:19px}
+.step h3{font-size:20px;color:var(--deep);margin:20px 0 8px}
+.step p{color:var(--mut);font-size:15px}
+/* reviews + founders */
+.rev{background:var(--mist)}
+.revgrid{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;margin-top:54px;align-items:stretch}
+.rate{background:var(--navy);color:#fff;border-radius:26px;padding:46px 42px;display:flex;flex-direction:column;justify-content:center}
+.rate .big{font-size:92px;font-weight:800;line-height:1}
+.rate .stars{color:var(--cyan2);font-size:26px;margin:14px 0}
+.rate p{color:#B9CBE6;font-size:16.5px;max-width:420px}
+.people{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.person{background:#fff;border-radius:26px;overflow:hidden}
+.person img{width:100%;aspect-ratio:1/1.02;object-fit:cover;object-position:top}
+.person .tx{padding:20px 22px 24px}
+.person h3{font-size:18px;color:var(--deep)}
+.person p{font-size:14px;color:var(--mut)}
+/* pricing */
+.pricegrid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:54px;max-width:920px}
+.plan{background:var(--mist);border-radius:26px;padding:42px 38px}
+.plan.hot{background:var(--navy);color:#fff}
+.plan h3{font-size:21px}
+.plan .amt{font-size:58px;font-weight:800;line-height:1.1;margin:16px 0 4px;color:var(--deep)}
+.plan.hot .amt{color:#fff}
+.plan .per{color:var(--mut);font-weight:600}
+.plan.hot .per{color:#A9BEDD}
+.plan ul{list-style:none;margin:26px 0 32px}
+.plan li{padding:9px 0 9px 30px;position:relative;font-size:15.5px}
+.plan li:before{content:"";position:absolute;left:0;top:16px;width:14px;height:8px;border-left:3px solid #0A8FB8;border-bottom:3px solid #0A8FB8;transform:rotate(-45deg)}
+.plan.hot li:before{border-color:var(--cyan2)}
+.plan .btn{width:100%}
+/* faq */
+.faq{background:var(--mist)}
+.faqitem{background:#fff;border-radius:18px;margin-top:16px;overflow:hidden}
+.faqitem button{width:100%;text-align:left;background:none;border:none;font-family:inherit;font-size:17.5px;font-weight:600;color:var(--deep);padding:24px 28px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:18px;min-height:56px}
+.faqitem .pm{flex:none;width:34px;height:34px;border-radius:50%;background:var(--cyan);color:var(--deep);display:flex;align-items:center;justify-content:center;font-size:21px;font-weight:700}
+.faqitem .ans{padding:0 28px 26px;color:var(--mut);font-size:16px;max-width:820px}
+/* cta */
+.cta{background:linear-gradient(150deg,var(--navy),var(--deep));color:#fff;text-align:center;position:relative;overflow:hidden}
+.cta h2{color:#fff;font-size:clamp(38px,5.4vw,68px);max-width:840px;margin:0 auto}
+.cta p{color:#B9CBE6;font-size:18px;margin:22px auto 38px;max-width:580px}
+.cta .mail{display:block;margin-top:24px;color:var(--cyan2);font-weight:600;font-size:17px}
+/* footer */
+footer{background:var(--deep);color:#A9BEDD;padding:70px 0 34px;border-top:1px solid rgba(255,255,255,.1)}
+.fgrid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.3fr;gap:40px}
+footer .logo{display:inline-flex;width:fit-content}
+footer h4{color:#fff;font-size:16px;margin-bottom:18px}
+footer a.fl{display:block;padding:6px 0;font-size:15px}
+footer a.fl:hover{color:var(--cyan2)}
+footer p{font-size:15px;margin-top:18px;max-width:320px}
+.fbot{margin-top:54px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
+.fbot a{color:var(--cyan2);font-weight:600}
+@media(max-width:1020px){.workgrid{grid-template-columns:1fr 1fr}.svcgrid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.fgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:820px){
+nav.desk,.hbar>.btn{display:none}.burger{display:flex}.drawer.open{display:block}
+.hero{padding:138px 0 84px}section{padding:76px 0}
+.revgrid,.pricegrid{grid-template-columns:1fr}
+.rate .big{font-size:70px}
+}
+@media(max-width:560px){
+.wrap{padding:0 20px}.workgrid,.svcgrid,.steps,.people,.fgrid{grid-template-columns:1fr}
+.hero h1{font-size:42px}.hero p{font-size:17px}
+.plan,.rate{padding:34px 26px}
+}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<script type="text/babel">
+const {useState,useEffect,useRef}=React;
+
+const WORK=[
+ {img:'../assets/dclinics.jpg',name:'DClinics',desc:'Healthcare and patient management platform for clinics.'},
+ {img:'../assets/pukhtoon.jpg',name:'Pukhtoon Education',desc:'E-learning platform for online IELTS preparation.'},
+ {img:'../assets/mdcat.jpg',name:'MDCAT Prep Master App',desc:'Mobile exam preparation app for medical students.'},
+ {img:'../assets/verone.jpg',name:'Verone',desc:'Premium e-commerce store experience for fashion.'},
+];
+const SERVICES=[
+ ['Custom Web Development','Fast, custom websites built around your business, your customers and your sales goals.'],
+ ['Brand Identity Design','Logos and complete brand identities that make your business look established and trusted.'],
+ ['AI and Automation','Chatbots and smart workflows that answer customers and save your team hours every week.'],
+ ['SEO and Growth','Search optimisation that helps the right customers find you on Google and AI search.'],
+ ['Social Media Marketing','Content and campaigns that keep your brand visible and bring in enquiries.'],
+ ['Software and App Development','Custom software and mobile apps, from first idea to launch and support.'],
+];
+const STEPS=[
+ ['Discover','We learn your business, your customers and what success looks like for you.'],
+ ['Design','You see real design options first and pick the direction you love.'],
+ ['Build','We build, test on real phones and refine every screen with you.'],
+ ['Grow','We launch, support you after go-live and help you keep growing.'],
+];
+const FAQS=[
+ ['How much does a website cost?','A complete business website starts at $499 one-time. If you prefer to spread the cost, our monthly plan is $89 per month with no large upfront payment. Your exact quote depends on pages and features, and we confirm it before any work starts.'],
+ ['How long does a project take?','Most business websites are ready within two to four weeks. Online stores and custom software take longer, and we give you a clear timeline before we begin.'],
+ ['Do you work with clients outside Pakistan?','Yes. ABIZ Global Services works with businesses in the USA, UK and beyond. Everything runs over chat, email and recorded video updates, so time zones are never a problem.'],
+ ['Can you redesign my existing website?','Yes. We review your current site, keep what works, and rebuild the rest so it loads faster, looks modern and turns more visitors into customers.'],
+ ['What support do I get after launch?','You get launch support, training on how to manage your site, and ongoing help whenever you need changes, updates or new features.'],
+];
+
+function useReveal(){
+ useEffect(()=>{
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  return ()=>io.disconnect();
+ },[]);
+}
+
+/* Glass sphere fragments with spring physics, Noomo style */
+function GlassCanvas(){
+ const ref=useRef(null);
+ useEffect(()=>{
+  const cv=ref.current,ctx=cv.getContext('2d');
+  let W,H,dpr=Math.min(window.devicePixelRatio||1,2),raf,t=0;
+  const mouse={x:-9999,y:-9999};
+  function resize(){const r=cv.parentElement.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);}
+  resize();window.addEventListener('resize',resize);
+  /* shards on a sphere: spherical coords + spring offset */
+  const shards=[];
+  for(let i=0;i<34;i++){
+    const th=Math.acos(1-2*(i+0.5)/34), ph=i*2.39996;
+    shards.push({th,ph,size:15+((i*37)%26),rot:i*1.7,ox:0,oy:0,vx:0,vy:0,seed:i*0.83});
+  }
+  const onMove=e=>{const r=cv.getBoundingClientRect();mouse.x=e.clientX-r.left;mouse.y=e.clientY-r.top;};
+  const onLeave=()=>{mouse.x=-9999;mouse.y=-9999;};
+  cv.parentElement.addEventListener('pointermove',onMove);
+  cv.parentElement.addEventListener('pointerleave',onLeave);
+  function draw(){
+    t+=0.006;ctx.clearRect(0,0,W,H);
+    const mobile=W<820;
+    const cx=mobile?W*0.80:W*0.77, cy=mobile?H*0.26:H*0.50;
+    const R=Math.min(W,H)*(mobile?0.34:0.31);
+    /* soft glow */
+    const g=ctx.createRadialGradient(cx,cy,0,cx,cy,R*1.7);
+    g.addColorStop(0,'rgba(70,237,255,0.30)');g.addColorStop(0.55,'rgba(34,200,238,0.12)');g.addColorStop(1,'rgba(34,200,238,0)');
+    ctx.fillStyle=g;ctx.beginPath();ctx.arc(cx,cy,R*1.7,0,7);ctx.fill();
+    /* sphere wire arcs */
+    ctx.strokeStyle='rgba(11,42,91,0.14)';ctx.lineWidth=1.2;
+    for(let k=0;k<3;k++){
+      ctx.beginPath();
+      ctx.ellipse(cx,cy,R,R*Math.abs(Math.cos(t*0.7+k*1.05))*0.92+6,t*0.35+k*1.05,0,7);
+      ctx.stroke();
+    }
+    ctx.beginPath();ctx.arc(cx,cy,R,0,7);ctx.strokeStyle='rgba(255,255,255,0.9)';ctx.lineWidth=2.2;ctx.stroke();
+    /* project + sort shards back to front */
+    const pts=shards.map(s=>{
+      const ph=s.ph+t*0.55;
+      const x=Math.sin(s.th)*Math.cos(ph),y=Math.cos(s.th),z=Math.sin(s.th)*Math.sin(ph);
+      const breathe=1+Math.sin(t*2+s.seed)*0.035;
+      let px=cx+x*R*breathe, py=cy+y*R*0.96*breathe;
+      /* mouse repulsion + spring home = physics feel */
+      const dx=px+s.ox-mouse.x, dy=py+s.oy-mouse.y, d=Math.hypot(dx,dy);
+      if(d<150&&d>0.1){const f=(150-d)/150*2.6;s.vx+=dx/d*f;s.vy+=dy/d*f;}
+      s.vx+=(-s.ox*0.045);s.vy+=(-s.oy*0.045);
+      s.vx*=0.90;s.vy*=0.90;s.ox+=s.vx;s.oy+=s.vy;
+      return {s,px:px+s.ox,py:py+s.oy,z,scale:0.55+(z+1)*0.42};
+    }).sort((a,b)=>a.z-b.z);
+    pts.forEach(({s,px,py,z,scale})=>{
+      const sz=s.size*scale*(R/300+0.55);
+      const rot=s.rot+t*(0.25+((s.seed*10)%5)*0.06);
+      ctx.save();ctx.translate(px,py);ctx.rotate(rot);
+      const alpha=(mobile?0.13:0.20)+(z+1)*0.20;
+      const grad=ctx.createLinearGradient(-sz,-sz,sz,sz);
+      grad.addColorStop(0,'rgba(255,255,255,'+(alpha+0.25)+')');
+      grad.addColorStop(0.5,'rgba(140,220,245,'+alpha+')');
+      grad.addColorStop(1,'rgba(11,42,91,'+(alpha*0.75)+')');
+      ctx.fillStyle=grad;
+      ctx.strokeStyle='rgba(255,255,255,'+(alpha+0.3)+')';ctx.lineWidth=1.4;
+      /* irregular glass shard polygon */
+      ctx.beginPath();
+      ctx.moveTo(-sz*0.7,-sz*0.25);ctx.lineTo(-sz*0.1,-sz*0.75);ctx.lineTo(sz*0.75,-sz*0.35);
+      ctx.lineTo(sz*0.45,sz*0.55);ctx.lineTo(-sz*0.35,sz*0.7);ctx.closePath();
+      ctx.fill();ctx.stroke();
+      /* specular edge */
+      ctx.beginPath();ctx.moveTo(-sz*0.1,-sz*0.75);ctx.lineTo(sz*0.75,-sz*0.35);
+      ctx.strokeStyle='rgba(255,255,255,0.95)';ctx.lineWidth=2;ctx.stroke();
+      ctx.restore();
+    });
+    raf=requestAnimationFrame(draw);
+  }
+  draw();
+  return ()=>{cancelAnimationFrame(raf);window.removeEventListener('resize',resize);};
+ },[]);
+ return <canvas id="glass" ref={ref} aria-hidden="true"></canvas>;
+}
+
+function Header(){
+ const [open,setOpen]=useState(false);
+ const links=[['Home','#top'],['Services','#services'],['About','#about'],['Portfolio','#work'],['Pricing','#pricing'],['Contact','#contact']];
+ return <header>
+  <div className="wrap hbar">
+   <a className="logo" href="#top" aria-label="ABIZ Global Services home"><img src="../assets/logo-white.png" alt="ABIZ Global Services"/></a>
+   <nav className="desk">{links.map(l=><a key={l[0]} href={l[1]}>{l[0]}</a>)}</nav>
+   <a className="btn" href="#contact">Grow My Business</a>
+   <button className="burger" aria-label="Open menu" onClick={()=>setOpen(!open)}><span></span><span></span><span></span></button>
+  </div>
+  <div className={"drawer"+(open?" open":"")}>
+   {links.map(l=><a key={l[0]} href={l[1]} onClick={()=>setOpen(false)}>{l[0]}</a>)}
+   <a className="btn" href="#contact" onClick={()=>setOpen(false)}>Grow My Business</a>
+  </div>
+ </header>;
+}
+
+function Faq(){
+ const [open,setOpen]=useState(0);
+ return <section className="faq" id="faq"><div className="wrap">
+  <h2 className="reveal">Questions, answered clearly</h2>
+  <p className="lead reveal">Everything you need to know before we start building together.</p>
+  <div style={{marginTop:38}}>
+  {FAQS.map((f,i)=><div className="faqitem reveal" key={i}>
+    <button onClick={()=>setOpen(open===i?-1:i)} aria-expanded={open===i}>{f[0]}<span className="pm">{open===i?'−':'+'}</span></button>
+    {open===i&&<div className="ans">{f[1]}</div>}
+  </div>)}
+  </div>
+ </div></section>;
+}
+
+function App(){
+ useReveal();
+ return <div id="top">
+  <Header/>
+  <section className="hero" style={{paddingTop:168}}>
+   <GlassCanvas/>
+   <div className="wrap">
+    <h1>Where your business meets <span className="hl">creative technology</span></h1>
+    <p>ABIZ Global Services is your independent partner for websites, online stores, apps and automation, engineered to scale your business.</p>
+    <a className="btn" href="#contact">Grow My Business</a>
+    <div className="trust"><span className="stars">★★★★☆</span><span>Rated 4.4 on Trustpilot</span></div>
+    <div className="scrollnote">SCROLL</div>
+   </div>
+  </section>
+
+  <section id="work"><div className="wrap">
+   <h2 className="reveal">Selected work</h2>
+   <p className="lead reveal">Real products we have designed and built for real businesses.</p>
+   <div className="workgrid">
+    {WORK.map(w=><a className="wcard reveal" href="#contact" key={w.name}>
+      <div className="ph"><img src={w.img} alt={w.name}/></div>
+      <div className="tx"><h3>{w.name}</h3><p>{w.desc}</p></div>
+    </a>)}
+   </div>
+  </div></section>
+
+  <section className="dark" id="services"><div className="wrap">
+   <h2 className="reveal">Our services</h2>
+   <p className="lead reveal">Full-cycle digital craft, from first sketch to launch and beyond.</p>
+   <div className="svcgrid">
+    {SERVICES.map((s,i)=><a className="svc reveal" href="#contact" key={s[0]}>
+      <div className="num">0{i+1}</div><h3>{s[0]}</h3><p>{s[1]}</p>
+    </a>)}
+   </div>
+  </div></section>
+
+  <section id="process"><div className="wrap">
+   <h2 className="reveal">A clear process, start to finish</h2>
+   <p className="lead reveal">You always know what happens next, and you approve each stage before we move on.</p>
+   <div className="steps">
+    {STEPS.map((s,i)=><div className="step reveal" key={s[0]}>
+      <div className="n">{i+1}</div><h3>{s[0]}</h3><p>{s[1]}</p>
+    </div>)}
+   </div>
+  </div></section>
+
+  <section className="rev" id="about"><div className="wrap">
+   <h2 className="reveal">Trusted by the businesses we build for</h2>
+   <div className="revgrid">
+    <div className="rate reveal">
+      <div className="big">4.4</div>
+      <div className="stars">★★★★☆</div>
+      <p>Our clients rate ABIZ Global Services 4.4 out of 5 on Trustpilot for clear communication, honest pricing and work delivered as promised.</p>
+    </div>
+    <div className="people">
+      <div className="person reveal"><img src="../assets/wafa.jpg" alt="Wafa Abbas"/><div className="tx"><h3>Wafa Abbas</h3><p>CEO and Co-Founder</p></div></div>
+      <div className="person reveal"><img src="../assets/ibrar.jpg" alt="Ibrar Ul Hassan"/><div className="tx"><h3>Ibrar Ul Hassan</h3><p>CTO and Co-Founder</p></div></div>
+    </div>
+   </div>
+  </div></section>
+
+  <section id="pricing"><div className="wrap">
+   <h2 className="reveal">Simple, honest pricing</h2>
+   <p className="lead reveal">One clear price, agreed before we start. No surprises later.</p>
+   <div className="pricegrid">
+    <div className="plan hot reveal">
+      <h3>Business Website</h3><div className="amt">$499</div><div className="per">one-time payment</div>
+      <ul><li>Custom designed website</li><li>Mobile friendly on every screen</li><li>Contact and enquiry forms</li><li>Basic SEO setup included</li><li>Launch support and training</li></ul>
+      <a className="btn" href="#contact">Grow My Business</a>
+    </div>
+    <div className="plan reveal">
+      <h3>Monthly Plan</h3><div className="amt">$89</div><div className="per">per month, no large upfront cost</div>
+      <ul><li>Your website built first</li><li>Hosting and maintenance handled</li><li>Regular updates and small changes</li><li>Priority support on chat</li><li>Cancel with clear terms</li></ul>
+      <a className="btn navy" href="#contact">Grow My Business</a>
+    </div>
+   </div>
+  </div></section>
+
+  <Faq/>
+
+  <section className="cta" id="contact"><div className="wrap">
+   <h2 className="reveal">Ready to build something that scales?</h2>
+   <p className="reveal">Tell us about your business and we will reply with clear next steps and an honest quote.</p>
+   <a className="btn reveal" href="mailto:contact@abizglobalservices.com">Grow My Business</a>
+   <a className="mail" href="mailto:contact@abizglobalservices.com">contact@abizglobalservices.com</a>
+  </div></section>
+
+  <footer><div className="wrap">
+   <div className="fgrid">
+    <div>
+      <a className="logo" href="#top"><img src="../assets/logo-white.png" alt="ABIZ Global Services"/></a>
+      <p>Websites, stores, apps and automation for businesses that want to grow.</p>
+    </div>
+    <div><h4>Services</h4>{SERVICES.slice(0,4).map(s=><a className="fl" href="#services" key={s[0]}>{s[0]}</a>)}</div>
+    <div><h4>Company</h4><a className="fl" href="#about">About</a><a className="fl" href="#work">Portfolio</a><a className="fl" href="#pricing">Pricing</a><a className="fl" href="#faq">FAQ</a></div>
+    <div><h4>Contact</h4><a className="fl" href="mailto:contact@abizglobalservices.com">contact@abizglobalservices.com</a><a className="fl" href="#contact">Start a project</a></div>
+   </div>
+   <div className="fbot">
+     <span>© 2026 ABIZ Global Services. All rights reserved.</span>
+     <span>Crafted by <a href="https://abizglobalservices.com" target="_blank" rel="noopener">ABIZ Global Services</a></span>
+   </div>
+  </div></footer>
+ </div>;
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<App/>);
+</script>
+</body>
+</html>
