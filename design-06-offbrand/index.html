@@ -1,416 +1,152 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ABIZ Global Services - A Different Creative Approach</title>
-<meta name="description" content="ABIZ Global Services builds websites, stores, apps and brands with a different creative approach.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><polygon points=%2250,12 92,86 8,86%22 fill=%22%230B2A5B%22/></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABIZ Global Services - A Different Creative Approach</title><meta name="description" content="ABIZ Global Services builds websites, stores, apps and brands with a different creative approach.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{--navy:#0B2A5B;--deep:#061A38;--ink:#0C1E38;--cyan:#22C8EE;--cyan2:#46EDFF;--paper:#F4F2EC;--mist:#ECE9E0;--mut:#5A6577}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:'Poppins',system-ui,sans-serif;color:var(--ink);background:var(--paper);overflow-x:hidden;line-height:1.6}
-::-webkit-scrollbar{width:11px}::-webkit-scrollbar-track{background:var(--mist)}::-webkit-scrollbar-thumb{background:var(--navy);border-radius:8px;border:2px solid var(--mist)}
-a{text-decoration:none;color:inherit}
-img{display:block;max-width:100%}
-.wrap{max-width:1300px;margin:0 auto;padding:0 32px}
-header{position:fixed;inset:0 0 auto 0;z-index:60;background:rgba(244,242,236,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(12,30,56,.12)}
-.hbar{display:flex;align-items:center;justify-content:space-between;gap:20px;height:78px}
-.logo{display:flex;align-items:center;background:var(--navy);border-radius:14px;padding:9px 16px}
-.logo img{height:34px;width:auto}
-nav.desk{display:flex;gap:34px}
-nav.desk a{font-weight:600;font-size:14px;letter-spacing:.08em;text-transform:uppercase;padding:10px 2px}
-nav.desk a:hover{color:#0A8FB8}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 30px;border-radius:999px;background:var(--cyan);color:var(--deep);font-weight:700;font-size:15px;border:none;cursor:pointer;font-family:inherit;transition:transform .25s,background .25s}
-.btn:hover{background:var(--cyan2);transform:translateY(-2px)}
-.btn.navy{background:var(--navy);color:#fff}
-.burger{display:none;width:48px;height:48px;border:none;border-radius:12px;background:var(--navy);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:6px}
-.burger span{display:block;width:22px;height:2.5px;background:#fff;border-radius:2px}
-.drawer{display:none;background:var(--deep);padding:14px 28px 26px}
-.drawer a{display:block;color:#fff;font-weight:700;font-size:20px;text-transform:uppercase;letter-spacing:.04em;padding:15px 4px;border-bottom:1px solid rgba(255,255,255,.14)}
-.drawer .btn{margin-top:18px;width:100%;text-transform:none;letter-spacing:0}
-.drawer.open{display:block}
-/* hero editorial */
-.hero{position:relative;padding:158px 0 96px;overflow:hidden;background:var(--paper)}
-#blob{position:absolute;inset:0;width:100%;height:100%}
-.hero .wrap{position:relative;z-index:2;pointer-events:none}
-.hero a{pointer-events:auto}
-.hero h1{font-size:clamp(56px,10.2vw,148px);line-height:.98;font-weight:800;letter-spacing:-.025em;text-transform:uppercase;color:var(--ink)}
-.hero h1 .row{display:block}
-.hero h1 .mid{text-align:right;color:var(--navy)}
-.hero h1 .cyan{color:#0A9CC4}
-.hero .sub{margin-top:52px;display:flex;justify-content:space-between;align-items:flex-end;gap:36px;flex-wrap:wrap}
-.hero p{font-size:19px;color:#3C4A5E;max-width:480px}
-.hero .trust{display:flex;align-items:center;gap:12px;font-weight:700;margin-top:22px;color:var(--ink)}
-.stars{color:#0A9CC4;letter-spacing:3px;font-size:19px}
-section{padding:108px 0}
-h2{font-size:clamp(40px,6vw,76px);line-height:1.02;font-weight:800;letter-spacing:-.02em;text-transform:uppercase}
-.lead{margin-top:18px;font-size:18px;max-width:620px}
-.reveal.in{animation:rise .8s ease both}
-@keyframes rise{from{opacity:.25;transform:translateY(26px)}to{opacity:1;transform:none}}
-/* work dark, tagged */
-.work{background:var(--deep);color:#fff}
-.work .lead{color:#A9BEDD}
-.wgrid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:60px}
-.wcard{background:#0C2A55;border-radius:26px;overflow:hidden;display:block;transition:transform .35s}
-.wcard:hover{transform:translateY(-8px)}
-.wcard .ph{aspect-ratio:16/10;overflow:hidden;background:#12366E}
-.wcard img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s}
-.wcard:hover img{transform:scale(1.05)}
-.wcard .tx{padding:26px 28px 30px}
-.wcard h3{font-size:27px;font-weight:700}
-.wcard p{color:#A9BEDD;font-size:15.5px;margin:6px 0 18px}
-.tags{display:flex;flex-wrap:wrap;gap:9px}
-.tag{background:var(--cyan);color:var(--deep);font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:7px 14px;border-radius:999px}
-.tag.alt{background:#fff;color:var(--navy)}
-/* services editorial rows */
-.svcrows{margin-top:58px}
-.svcrow{display:grid;grid-template-columns:90px 1fr 1.1fr;gap:28px;align-items:center;background:#fff;border-radius:22px;padding:30px 34px;margin-top:16px;transition:transform .3s,background .3s}
-.svcrow:hover{transform:translateX(8px);background:var(--navy);color:#fff}
-.svcrow .num{font-size:17px;font-weight:800;color:#0A9CC4;letter-spacing:.1em}
-.svcrow h3{font-size:clamp(21px,2.6vw,30px);font-weight:700;line-height:1.2}
-.svcrow p{color:var(--mut);font-size:15.5px}
-.svcrow:hover p{color:#B9CBE6}
-/* process */
-.process{background:var(--navy);color:#fff}
-.process .lead{color:#A9BEDD}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:58px}
-.step{background:#0E3268;border-radius:24px;padding:36px 28px}
-.step .n{font-size:54px;font-weight:800;color:var(--cyan2);line-height:1}
-.step h3{font-size:21px;margin:18px 0 8px;text-transform:uppercase;letter-spacing:.03em}
-.step p{color:#B9CBE6;font-size:15px}
-/* reviews */
-.revgrid{display:grid;grid-template-columns:1.15fr 1fr;gap:26px;margin-top:58px;align-items:stretch}
-.rate{background:var(--deep);color:#fff;border-radius:28px;padding:50px 44px;display:flex;flex-direction:column;justify-content:center}
-.rate .big{font-size:clamp(84px,10vw,132px);font-weight:800;line-height:.95}
-.rate .stars{color:var(--cyan2);font-size:27px;margin:16px 0}
-.rate p{color:#A9BEDD;font-size:17px;max-width:440px}
-.people{display:grid;grid-template-columns:1fr 1fr;gap:26px}
-.person{background:#fff;border-radius:28px;overflow:hidden}
-.person img{width:100%;aspect-ratio:1/1.05;object-fit:cover;object-position:top}
-.person .tx{padding:20px 22px 24px}
-.person h3{font-size:18px}
-.person p{font-size:14px;color:var(--mut)}
-/* pricing dark contrast */
-.pricing{background:var(--deep);color:#fff}
-.pricing .lead{color:#A9BEDD}
-.pricegrid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:58px;max-width:960px}
-.plan{background:#0C2A55;border-radius:28px;padding:44px 40px}
-.plan.hot{background:var(--cyan);color:var(--deep)}
-.plan h3{font-size:20px;text-transform:uppercase;letter-spacing:.05em}
-.plan .amt{font-size:66px;font-weight:800;line-height:1.05;margin:16px 0 2px}
-.plan .per{font-weight:600;color:#A9BEDD}
-.plan.hot .per{color:#0B4A63}
-.plan ul{list-style:none;margin:26px 0 34px}
-.plan li{padding:9px 0 9px 30px;position:relative;font-size:15.5px}
-.plan li:before{content:"";position:absolute;left:0;top:16px;width:14px;height:8px;border-left:3px solid var(--cyan2);border-bottom:3px solid var(--cyan2);transform:rotate(-45deg)}
-.plan.hot li:before{border-color:var(--navy)}
-.plan .btn{width:100%}
-.plan.hot .btn{background:var(--navy);color:#fff}
-/* faq */
-.faqitem{background:#fff;border-radius:20px;margin-top:16px;overflow:hidden}
-.faqitem button{width:100%;text-align:left;background:none;border:none;font-family:inherit;font-size:18px;font-weight:700;color:var(--ink);padding:25px 28px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:18px;min-height:58px}
-.faqitem .pm{flex:none;width:36px;height:36px;border-radius:50%;background:var(--cyan);color:var(--deep);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700}
-.faqitem .ans{padding:0 28px 27px;color:var(--mut);font-size:16px;max-width:840px}
-/* cta */
-.cta{background:var(--paper);text-align:left;position:relative;overflow:hidden}
-.cta h2{font-size:clamp(48px,8.4vw,116px)}
-.cta h2 .cyan{color:#0A9CC4}
-.cta p{font-size:19px;color:#3C4A5E;margin:28px 0 38px;max-width:560px}
-.cta .mail{display:block;margin-top:24px;color:#0A8FB8;font-weight:700;font-size:17px}
-footer{background:var(--deep);color:#A9BEDD;padding:72px 0 34px}
-.fgrid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.3fr;gap:40px}
-footer .logo{display:inline-flex;width:fit-content}
-footer h4{color:#fff;font-size:15px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:18px}
-footer a.fl{display:block;padding:6px 0;font-size:15px}
-footer a.fl:hover{color:var(--cyan2)}
-footer p{font-size:15px;margin-top:18px;max-width:320px}
-.fbot{margin-top:54px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
-.fbot a{color:var(--cyan2);font-weight:600}
-@media(max-width:1020px){.steps{grid-template-columns:1fr 1fr}.fgrid{grid-template-columns:1fr 1fr}}
-@media(max-width:860px){
-nav.desk,.hbar>.btn{display:none}.burger{display:flex}
-.hero{padding:132px 0 76px}section{padding:78px 0}
-.wgrid,.revgrid,.pricegrid{grid-template-columns:1fr}
-.svcrow{grid-template-columns:56px 1fr}.svcrow p{grid-column:2}
-.hero h1 .mid{text-align:left}
-}
-@media(max-width:560px){
-.wrap{padding:0 20px}.steps,.people,.fgrid{grid-template-columns:1fr}
-.hero h1{font-size:52px}.hero p{font-size:17px}
-.svcrow{padding:26px 22px}.plan,.rate{padding:36px 26px}
-}
-</style>
-</head>
-<body>
-<div id="root"></div>
-<script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
-<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
-<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
-<script type="text/babel">
-const {useState,useEffect,useRef}=React;
-
-const WORK=[
- {img:'../assets/dclinics.jpg',name:'DClinics',desc:'Healthcare and patient management platform for clinics.',tags:['Development','3D','Branding']},
- {img:'../assets/pukhtoon.jpg',name:'Pukhtoon Education',desc:'E-learning platform for online IELTS preparation.',tags:['WebGL','Development','Branding']},
- {img:'../assets/mdcat.jpg',name:'MDCAT Prep Master App',desc:'Mobile exam preparation app for medical students.',tags:['Development','3D']},
- {img:'../assets/verone.jpg',name:'Verone',desc:'Premium e-commerce store experience for fashion.',tags:['Branding','Development','WebGL']},
-];
-const SERVICES=[
- ['Custom Web Development','Fast, custom websites built around your business, your customers and your sales goals.'],
- ['Brand Identity Design','Logos and complete brand identities that make your business look established and trusted.'],
- ['AI and Automation','Chatbots and smart workflows that answer customers and save your team hours every week.'],
- ['SEO and Growth','Search optimisation that helps the right customers find you on Google and AI search.'],
- ['Social Media Marketing','Content and campaigns that keep your brand visible and bring in enquiries.'],
- ['Software and App Development','Custom software and mobile apps, from first idea to launch and support.'],
-];
-const STEPS=[
- ['Discover','We learn your business, your customers and what success looks like for you.'],
- ['Design','You see real design options first and pick the direction you love.'],
- ['Build','We build, test on real phones and refine every screen with you.'],
- ['Grow','We launch, support you after go-live and help you keep growing.'],
-];
-const FAQS=[
- ['How much does a website cost?','A complete business website starts at $499 one-time. If you prefer to spread the cost, our monthly plan is $89 per month with no large upfront payment. Your exact quote depends on pages and features, and we confirm it before any work starts.'],
- ['How long does a project take?','Most business websites are ready within two to four weeks. Online stores and custom software take longer, and we give you a clear timeline before we begin.'],
- ['Do you work with clients outside Pakistan?','Yes. ABIZ Global Services works with businesses in the USA, UK and beyond. Everything runs over chat, email and recorded video updates, so time zones are never a problem.'],
- ['Can you redesign my existing website?','Yes. We review your current site, keep what works, and rebuild the rest so it loads faster, looks modern and turns more visitors into customers.'],
- ['What support do I get after launch?','You get launch support, training on how to manage your site, and ongoing help whenever you need changes, updates or new features.'],
-];
-
-function useReveal(){
- useEffect(()=>{
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
-  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-  return ()=>io.disconnect();
- },[]);
-}
-
-/* Morphing glass blob with orbit rings, OFF+BRAND style */
-function BlobCanvas(){
- const ref=useRef(null);
- useEffect(()=>{
-  const cv=ref.current,ctx=cv.getContext('2d');
-  let W,H,dpr=Math.min(window.devicePixelRatio||1,2),raf,t=0;
-  const mouse={x:0.5,y:0.5},cur={x:0.5,y:0.5};
-  function resize(){const r=cv.parentElement.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);}
-  resize();window.addEventListener('resize',resize);
-  const onMove=e=>{const r=cv.getBoundingClientRect();mouse.x=(e.clientX-r.left)/r.width;mouse.y=(e.clientY-r.top)/r.height;};
-  cv.parentElement.addEventListener('pointermove',onMove);
-  function blobPath(cx,cy,R,phase){
-    ctx.beginPath();
-    const N=90;
-    for(let i=0;i<=N;i++){
-      const a=i/N*Math.PI*2;
-      const wob=1+0.13*Math.sin(a*3+phase)+0.09*Math.sin(a*5-phase*1.4)+0.05*Math.cos(a*2+phase*0.7);
-      const x=cx+Math.cos(a)*R*wob, y=cy+Math.sin(a)*R*wob*0.96;
-      i===0?ctx.moveTo(x,y):ctx.lineTo(x,y);
-    }
-    ctx.closePath();
-  }
-  function draw(){
-    t+=0.008;
-    cur.x+=(mouse.x-cur.x)*0.045;cur.y+=(mouse.y-cur.y)*0.045;
-    ctx.clearRect(0,0,W,H);
-    const mobile=W<860;
-    const cx=W*(mobile?0.74:0.60)+(cur.x-0.5)*46;
-    const cy=H*(mobile?0.27:0.46)+(cur.y-0.5)*36;
-    const R=Math.min(W,H)*(mobile?0.34:0.36);
-    /* dashed orbit rings */
-    ctx.save();ctx.translate(cx,cy);ctx.rotate(-0.32+t*0.03);
-    ctx.setLineDash([5,9]);ctx.strokeStyle='rgba(12,30,56,0.35)';ctx.lineWidth=1.3;
-    ctx.beginPath();ctx.ellipse(0,0,R*1.62,R*1.06,0,0,7);ctx.stroke();
-    ctx.beginPath();ctx.ellipse(0,0,R*1.38,R*0.88,0,0,7);ctx.stroke();
-    ctx.restore();ctx.setLineDash([]);
-    /* glass sphere body */
-    const g=ctx.createRadialGradient(cx-R*0.38,cy-R*0.42,R*0.08,cx,cy,R*1.25);
-    g.addColorStop(0,'rgba(255,255,255,0.98)');
-    g.addColorStop(0.28,'rgba(160,232,250,0.92)');
-    g.addColorStop(0.58,'rgba(34,200,238,0.88)');
-    g.addColorStop(0.84,'rgba(11,42,91,0.94)');
-    g.addColorStop(1,'rgba(6,26,56,0.97)');
-    blobPath(cx,cy,R,t*1.6);ctx.fillStyle=g;ctx.fill();
-    /* inner facet arcs */
-    ctx.save();blobPath(cx,cy,R,t*1.6);ctx.clip();
-    ctx.strokeStyle='rgba(255,255,255,0.4)';ctx.lineWidth=1.6;
-    for(let k=0;k<4;k++){
-      ctx.beginPath();
-      ctx.ellipse(cx,cy,R*(0.95-k*0.2),R*0.92,t*0.4+k*0.8,0,7);
-      ctx.stroke();
-    }
-    /* specular highlight */
-    const hg=ctx.createRadialGradient(cx-R*0.4,cy-R*0.46,0,cx-R*0.4,cy-R*0.46,R*0.55);
-    hg.addColorStop(0,'rgba(255,255,255,0.95)');hg.addColorStop(1,'rgba(255,255,255,0)');
-    ctx.fillStyle=hg;ctx.beginPath();ctx.arc(cx-R*0.4,cy-R*0.46,R*0.55,0,7);ctx.fill();
-    ctx.restore();
-    /* orbiting glass fragments */
-    for(let i=0;i<7;i++){
-      const a=t*(0.5+i*0.07)+i*0.95;
-      const fx=cx+Math.cos(a)*R*1.45, fy=cy+Math.sin(a)*R*0.92-10;
-      const sz=13+((i*23)%22);
-      ctx.save();ctx.translate(fx,fy);ctx.rotate(a*1.4);
-      const fg=ctx.createLinearGradient(-sz,-sz,sz,sz);
-      fg.addColorStop(0,'rgba(255,255,255,0.95)');fg.addColorStop(0.55,'rgba(120,220,248,0.75)');fg.addColorStop(1,'rgba(11,42,91,0.8)');
-      ctx.fillStyle=fg;ctx.strokeStyle='rgba(255,255,255,0.9)';ctx.lineWidth=1.2;
-      ctx.beginPath();ctx.moveTo(-sz*0.7,sz*0.4);ctx.lineTo(0,-sz*0.8);ctx.lineTo(sz*0.75,sz*0.35);ctx.lineTo(sz*0.1,sz*0.7);ctx.closePath();
-      ctx.fill();ctx.stroke();ctx.restore();
-    }
-    raf=requestAnimationFrame(draw);
-  }
-  draw();
-  return ()=>{cancelAnimationFrame(raf);window.removeEventListener('resize',resize);};
- },[]);
- return <canvas id="blob" ref={ref} aria-hidden="true"></canvas>;
-}
-
-function Header(){
- const [open,setOpen]=useState(false);
- const links=[['Home','#top'],['Services','#services'],['About','#about'],['Portfolio','#work'],['Pricing','#pricing'],['Contact','#contact']];
- return <header>
-  <div className="wrap hbar">
-   <a className="logo" href="#top" aria-label="ABIZ Global Services home"><img src="../assets/logo-white.png" alt="ABIZ Global Services"/></a>
-   <nav className="desk">{links.map(l=><a key={l[0]} href={l[1]}>{l[0]}</a>)}</nav>
-   <a className="btn" href="#contact">Grow My Business</a>
-   <button className="burger" aria-label="Open menu" onClick={()=>setOpen(!open)}><span></span><span></span><span></span></button>
-  </div>
-  <div className={"drawer"+(open?" open":"")}>
-   {links.map(l=><a key={l[0]} href={l[1]} onClick={()=>setOpen(false)}>{l[0]}</a>)}
-   <a className="btn" href="#contact" onClick={()=>setOpen(false)}>Grow My Business</a>
-  </div>
- </header>;
-}
-
-function Faq(){
- const [open,setOpen]=useState(0);
- return <section id="faq"><div className="wrap">
-  <h2 className="reveal">Questions, answered</h2>
-  <p className="lead reveal">Everything you need to know before we start building together.</p>
-  <div style={{marginTop:42}}>
-  {FAQS.map((f,i)=><div className="faqitem reveal" key={i}>
-    <button onClick={()=>setOpen(open===i?-1:i)} aria-expanded={open===i}>{f[0]}<span className="pm">{open===i?'−':'+'}</span></button>
-    {open===i&&<div className="ans">{f[1]}</div>}
-  </div>)}
-  </div>
- </div></section>;
-}
-
-function App(){
- useReveal();
- return <div id="top">
-  <Header/>
-  <section className="hero">
-   <BlobCanvas/>
-   <div className="wrap">
-    <h1>
-      <span className="row">A different</span>
-      <span className="row mid">Creative</span>
-      <span className="row">Approach<span className="cyan">.</span></span>
-    </h1>
-    <div className="sub">
-      <div>
-        <p>We build websites, stores and apps that accelerate digital growth, with branding, automation and marketing under one roof.</p>
-        <div className="trust"><span className="stars">★★★★☆</span><span>Rated 4.4 on Trustpilot</span></div>
-      </div>
-      <a className="btn" href="#contact">Grow My Business</a>
-    </div>
-   </div>
-  </section>
-
-  <section className="work" id="work"><div className="wrap">
-   <h2 className="reveal">Selected work</h2>
-   <p className="lead reveal">Real products, tagged by the craft behind them.</p>
-   <div className="wgrid">
-    {WORK.map(w=><a className="wcard reveal" href="#contact" key={w.name}>
-      <div className="ph"><img src={w.img} alt={w.name}/></div>
-      <div className="tx"><h3>{w.name}</h3><p>{w.desc}</p>
-      <div className="tags">{w.tags.map((t,i)=><span className={"tag"+(i%2?" alt":"")} key={t}>{t}</span>)}</div></div>
-    </a>)}
-   </div>
-  </div></section>
-
-  <section id="services"><div className="wrap">
-   <h2 className="reveal">What we do</h2>
-   <p className="lead reveal">End to end technical execution and digital growth, in one team.</p>
-   <div className="svcrows">
-    {SERVICES.map((s,i)=><a className="svcrow reveal" href="#contact" key={s[0]}>
-      <div className="num">0{i+1}</div><h3>{s[0]}</h3><p>{s[1]}</p>
-    </a>)}
-   </div>
-  </div></section>
-
-  <section className="process" id="process"><div className="wrap">
-   <h2 className="reveal">How it works</h2>
-   <p className="lead reveal">A clear process, and you approve each stage before we move on.</p>
-   <div className="steps">
-    {STEPS.map((s,i)=><div className="step reveal" key={s[0]}>
-      <div className="n">0{i+1}</div><h3>{s[0]}</h3><p>{s[1]}</p>
-    </div>)}
-   </div>
-  </div></section>
-
-  <section id="about"><div className="wrap">
-   <h2 className="reveal">Rated by clients</h2>
-   <div className="revgrid">
-    <div className="rate reveal">
-      <div className="big">4.4</div>
-      <div className="stars">★★★★☆</div>
-      <p>Our clients rate ABIZ Global Services 4.4 out of 5 on Trustpilot for clear communication, honest pricing and work delivered as promised.</p>
-    </div>
-    <div className="people">
-      <div className="person reveal"><img src="../assets/wafa.jpg" alt="Wafa Abbas"/><div className="tx"><h3>Wafa Abbas</h3><p>CEO and Co-Founder</p></div></div>
-      <div className="person reveal"><img src="../assets/ibrar.jpg" alt="Ibrar Ul Hassan"/><div className="tx"><h3>Ibrar Ul Hassan</h3><p>CTO and Co-Founder</p></div></div>
-    </div>
-   </div>
-  </div></section>
-
-  <section className="pricing" id="pricing"><div className="wrap">
-   <h2 className="reveal">Honest pricing</h2>
-   <p className="lead reveal">One clear price, agreed before we start. No surprises later.</p>
-   <div className="pricegrid">
-    <div className="plan hot reveal">
-      <h3>Business Website</h3><div className="amt">$499</div><div className="per">one-time payment</div>
-      <ul><li>Custom designed website</li><li>Mobile friendly on every screen</li><li>Contact and enquiry forms</li><li>Basic SEO setup included</li><li>Launch support and training</li></ul>
-      <a className="btn" href="#contact">Grow My Business</a>
-    </div>
-    <div className="plan reveal">
-      <h3>Monthly Plan</h3><div className="amt">$89</div><div className="per">per month, no large upfront cost</div>
-      <ul><li>Your website built first</li><li>Hosting and maintenance handled</li><li>Regular updates and small changes</li><li>Priority support on chat</li><li>Cancel with clear terms</li></ul>
-      <a className="btn" href="#contact">Grow My Business</a>
-    </div>
-   </div>
-  </div></section>
-
-  <Faq/>
-
-  <section className="cta" id="contact"><div className="wrap">
-   <h2 className="reveal">Let us build<br/>yours<span className="cyan">.</span></h2>
-   <p className="reveal">Tell us about your business and we will reply with clear next steps and an honest quote.</p>
-   <a className="btn navy reveal" href="mailto:contact@abizglobalservices.com">Grow My Business</a>
-   <a className="mail" href="mailto:contact@abizglobalservices.com">contact@abizglobalservices.com</a>
-  </div></section>
-
-  <footer><div className="wrap">
-   <div className="fgrid">
-    <div>
-      <a className="logo" href="#top"><img src="../assets/logo-white.png" alt="ABIZ Global Services"/></a>
-      <p>Websites, stores, apps and automation for businesses that want to grow.</p>
-    </div>
-    <div><h4>Services</h4>{SERVICES.slice(0,4).map(s=><a className="fl" href="#services" key={s[0]}>{s[0]}</a>)}</div>
-    <div><h4>Company</h4><a className="fl" href="#about">About</a><a className="fl" href="#work">Portfolio</a><a className="fl" href="#pricing">Pricing</a><a className="fl" href="#faq">FAQ</a></div>
-    <div><h4>Contact</h4><a className="fl" href="mailto:contact@abizglobalservices.com">contact@abizglobalservices.com</a><a className="fl" href="#contact">Start a project</a></div>
-   </div>
-   <div className="fbot">
-     <span>© 2026 ABIZ Global Services. All rights reserved.</span>
-     <span>Crafted by <a href="https://abizglobalservices.com" target="_blank" rel="noopener">ABIZ Global Services</a></span>
-   </div>
-  </div></footer>
- </div>;
-}
-ReactDOM.createRoot(document.getElementById('root')).render(<App/>);
-</script>
-</body>
-</html>
+<link rel="stylesheet" href="site.css"></head><body>
+<header class="site-header"><div class="wrap hbar">
+<a class="logo" href="" aria-label="ABIZ Global Services home"><img src="assets/abiz-logo-white.png" alt="ABIZ Global Services"></a>
+<nav class="desk"><a href="" class="active">Home</a><a href="services/" class="">Services</a><a href="about/" class="">About</a><a href="portfolio/" class="">Portfolio</a><a href="blog/" class="">Blog</a><a href="contact/" class="">Contact</a><a href="faqs/" class="">FAQs</a></nav>
+<a class="btn" href="contact/">Grow My Business</a>
+<button id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</div><div id="drawer"><a href="" class="active">Home</a><a href="services/" class="">Services</a><a href="about/" class="">About</a><a href="portfolio/" class="">Portfolio</a><a href="blog/" class="">Blog</a><a href="contact/" class="">Contact</a><a href="faqs/" class="">FAQs</a><a class="btn" href="contact/">Grow My Business</a></div></header>
+<section class="hero">
+<canvas id="heroCanvas" data-variant="offbrand" aria-hidden="true"></canvas>
+<div class="wrap">
+<h1><span class="row">A different</span><span class="row mid">Creative</span><span class="row">Approach<span class="cyan">.</span></span></h1>
+<div class="sub"><div>
+<p>We build websites, stores and apps that accelerate digital growth, with branding, automation and marketing under one roof.</p>
+<div class="trust"><span class="stars">★★★★☆</span><span>Rated 4.4 on Trustpilot</span></div>
+</div><a class="btn" href="contact/">Grow My Business</a></div>
+</div></section>
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Custom Web Development<b>•</b></span><span>Brand Identity Design<b>•</b></span><span>AI and Automation<b>•</b></span><span>SEO and Growth<b>•</b></span><span>Social Media Marketing<b>•</b></span><span>Software and App Development<b>•</b></span><span>Custom Web Development<b>•</b></span><span>Brand Identity Design<b>•</b></span><span>AI and Automation<b>•</b></span><span>SEO and Growth<b>•</b></span><span>Social Media Marketing<b>•</b></span><span>Software and App Development<b>•</b></span></div></div>
+<section class="dark" id="work"><div class="wrap">
+<h2 class="reveal">Selected work</h2>
+<p class="lead reveal">Real products we have designed and built for real businesses. The full portfolio shows 29 projects.</p>
+<div class="grid c3" style="margin-top:54px"><a class="card reveal" href="portfolio/dclinics-org/">
+<div class="thumb"><img src="assets/work/dclinics-org.jpg" alt="DClinics" loading="lazy"></div>
+<div class="body"><div class="tagrow"><span class="tag">Healthcare</span><span class="tag alt">Development</span></div><h3>DClinics</h3><p>Healthcare and patient management platform for clinics.</p></div></a><a class="card reveal" href="portfolio/">
+<div class="thumb"><img src="../assets/pukhtoon.jpg" alt="Pukhtoon Education" loading="lazy"></div>
+<div class="body"><div class="tagrow"><span class="tag">EdTech</span><span class="tag alt">Development</span></div><h3>Pukhtoon Education</h3><p>E-learning platform for online IELTS preparation.</p></div></a><a class="card reveal" href="portfolio/">
+<div class="thumb"><img src="../assets/mdcat.jpg" alt="MDCAT Prep Master App" loading="lazy"></div>
+<div class="body"><div class="tagrow"><span class="tag">EdTech</span><span class="tag alt">Development</span></div><h3>MDCAT Prep Master App</h3><p>Mobile exam preparation app for medical students.</p></div></a><a class="card reveal" href="portfolio/verone-online/">
+<div class="thumb"><img src="assets/work/verone-online.jpg" alt="Verone" loading="lazy"></div>
+<div class="body"><div class="tagrow"><span class="tag">Fashion</span><span class="tag alt">Development</span></div><h3>Verone</h3><p>Premium e-commerce store experience for fashion.</p></div></a><a class="card reveal" href="portfolio/velzosports-com/">
+<div class="thumb"><img src="assets/work/velzosports-com.jpg" alt="Velzo Sports" loading="lazy"></div>
+<div class="body"><div class="tagrow"><span class="tag">Sports</span><span class="tag alt">Development</span></div><h3>Velzo Sports</h3><p>Custom product catalog website with a B2B inquiry system.</p></div></a><a class="card reveal" href="portfolio/kamsons2-com/">
+<div class="thumb"><img src="assets/work/kamsons2-com.jpg" alt="Kam Sons" loading="lazy"></div>
+<div class="body"><div class="tagrow"><span class="tag">Fashion</span><span class="tag alt">Development</span></div><h3>Kam Sons</h3><p>Online store for a fashion retailer.</p></div></a></div>
+<p class="more reveal"><a class="btn " href="portfolio/">View the full portfolio</a></p>
+</div></section>
+<section class="services-sec" id="services"><div class="wrap">
+<h2 class="reveal">What we do</h2>
+<p class="lead reveal">End to end technical execution and digital growth, in one team.</p>
+<div class="svcrows"><a class="svcrow reveal" href="services/custom-web-development/">
+<div class="num">01</div><h3>Custom Web Development</h3><p>Fast, custom websites built around your business, your customers and your sales goals.</p></a><a class="svcrow reveal" href="services/brand-identity-design/">
+<div class="num">02</div><h3>Brand Identity Design</h3><p>Logos and complete brand identities that make your business look established and trusted.</p></a><a class="svcrow reveal" href="services/ai-automation/">
+<div class="num">03</div><h3>AI and Automation</h3><p>Chatbots and smart workflows that answer customers and save your team hours every week.</p></a><a class="svcrow reveal" href="services/seo-growth/">
+<div class="num">04</div><h3>SEO and Growth</h3><p>Search optimisation that helps the right customers find you on Google and AI search.</p></a><a class="svcrow reveal" href="services/social-media-marketing/">
+<div class="num">05</div><h3>Social Media Marketing</h3><p>Content and campaigns that keep your brand visible and bring in enquiries.</p></a><a class="svcrow reveal" href="services/software-app-development/">
+<div class="num">06</div><h3>Software and App Development</h3><p>Custom software and mobile apps, from first idea to launch and support.</p></a></div></div></section>
+<section class="statsband"><div class="wrap"><div class="stats"><div class="stat reveal"><b><span data-count="29">29</span></b><span>Projects in our portfolio</span></div><div class="stat reveal"><b><span data-count="8">8</span></b><span>People in the in-house team</span></div><div class="stat reveal"><b><span data-count="4.4">4.4</span></b><span>Trustpilot rating from client reviews</span></div><div class="stat reveal"><b><span data-count="6">6</span></b><span>Services under one roof</span></div></div></div></section>
+<section id="process"><div class="wrap">
+<h2 class="reveal">How it works</h2>
+<p class="lead reveal">You always know what happens next, and you approve each stage before we move on.</p>
+<div class="steps"><div class="step reveal"><div class="n">01</div><h3>Discover</h3><p>We learn your business, your customers and what success looks like for you.</p></div><div class="step reveal"><div class="n">02</div><h3>Design</h3><p>You see real design options first and pick the direction you love.</p></div><div class="step reveal"><div class="n">03</div><h3>Build</h3><p>We build, test on real phones and refine every screen with you.</p></div><div class="step reveal"><div class="n">04</div><h3>Grow</h3><p>We launch, support you after go-live and help you keep growing.</p></div></div></div></section>
+<section><div class="wrap"><div class="toolband reveal">
+<div><h2>All-in-One Marketing Tool</h2>
+<p>Plan, publish and track your marketing from one place. Built by ABIZ for small teams that want clear results without juggling five different apps.</p>
+<a class="btn" href="all-in-one-marketing-tool/">Explore the tool</a></div>
+<ul><li>Content planning and scheduling</li><li>Campaign tracking in one dashboard</li>
+<li>Clear reports you can actually read</li><li>Support from the team that built it</li></ul>
+</div></div></section>
+<section class="rev" id="about"><div class="wrap">
+<h2 class="reveal">Rated by clients</h2>
+<div class="revgrid">
+<div class="rate reveal"><div class="big">4.4</div><div class="stars">★★★★☆</div>
+<p>Our clients rate ABIZ Global Services 4.4 out of 5 on Trustpilot for clear communication, honest pricing and work delivered as promised.</p></div>
+<div class="people"><a class="person reveal" href="team/ceo/">
+<img src="assets/wafa-abbas-ceo.jpg" alt="Wafa Abbas" loading="lazy"><div class="tx"><h3>Wafa Abbas</h3><p>CEO and Co-Founder</p></div></a><a class="person reveal" href="team/cto/">
+<img src="assets/ibrar-ul-hassan-cto.jpg" alt="Ibrar Ul Hassan" loading="lazy"><div class="tx"><h3>Ibrar Ul Hassan</h3><p>CTO and Co-Founder</p></div></a></div>
+</div></div></section>
+<section><div class="wrap">
+<h2 class="reveal">Meet the team</h2>
+<p class="lead reveal">Eight people in-house: designers, developers and marketers who work on your project together.</p>
+<div class="grid c4" style="margin-top:54px"><a class="card team-card reveal" href="team/ceo/">
+<div class="thumb"><img src="assets/wafa-abbas-ceo.jpg" alt="Wafa Abbas" loading="lazy"></div>
+<div class="body"><h3>Wafa Abbas</h3><p>CEO and Co-Founder</p><span class="go">View profile</span></div></a><a class="card team-card reveal" href="team/cto/">
+<div class="thumb"><img src="assets/ibrar-ul-hassan-cto.jpg" alt="Ibrar Ul Hassan" loading="lazy"></div>
+<div class="body"><h3>Ibrar Ul Hassan</h3><p>CTO and Co-Founder</p><span class="go">View profile</span></div></a><a class="card team-card reveal" href="team/developer/">
+<div class="thumb"><img src="assets/muhammad-ali.jpg" alt="Muhammad Ali" loading="lazy"></div>
+<div class="body"><h3>Muhammad Ali</h3><p>Website Developer</p><span class="go">View profile</span></div></a><a class="card team-card reveal" href="team/seo-strategist/">
+<div class="thumb"><img src="assets/team-4.jpg" alt="Syed Ghyur Naqvi" loading="lazy"></div>
+<div class="body"><h3>Syed Ghyur Naqvi</h3><p>SEO Strategist</p><span class="go">View profile</span></div></a></div>
+<p class="more reveal"><a class="btn navy" href="team/">Meet the full team</a></p>
+</div></section>
+<section class="dark" id="pricing"><div class="wrap">
+<h2 class="reveal">Honest pricing</h2>
+<p class="lead reveal">One clear price, agreed before we start. No surprises later.</p>
+<div class="pricegrid">
+<div class="plan hot reveal"><h3>Business Website</h3><div class="amt">$499</div>
+<div class="per">one-time payment</div><ul><li>Custom designed website</li><li>Mobile friendly on every screen</li><li>Contact and enquiry forms</li><li>Basic SEO setup included</li><li>Launch support and training</li></ul>
+<a class="btn" href="contact/">Grow My Business</a></div>
+<div class="plan reveal"><h3>Monthly Plan</h3><div class="amt">$89</div>
+<div class="per">per month, no large upfront cost</div><ul><li>Your website built first</li><li>Hosting and maintenance handled</li><li>Regular updates and small changes</li><li>Priority support on chat</li><li>Cancel with clear terms</li></ul>
+<a class="btn " href="contact/">Grow My Business</a></div>
+</div></div></section>
+<section><div class="wrap">
+<h2 class="reveal">Guides for business owners</h2>
+<p class="lead reveal">Plain, honest answers on costs, hiring and growth, written by the ABIZ team.</p>
+<div class="grid c3" style="margin-top:54px"><a class="card reveal" href="blog/website-cost-pakistan/">
+<div class="thumb"><img src="assets/blog/website-cost-pakistan.jpg" alt="Website Cost in Pakistan (2026): Real Prices by Website Type" loading="lazy"></div>
+<div class="body"><div class="meta">Costs and pricing</div><h3>Website Cost in Pakistan (2026): Real Prices by Website Type</h3><span class="go">Read the guide</span></div></a><a class="card reveal" href="blog/what-is-ai-automation/">
+<div class="thumb"><img src="assets/blog/what-is-ai-automation.jpg" alt="What Is AI Automation? A Plain Guide for Business Owners" loading="lazy"></div>
+<div class="body"><div class="meta">AI and automation</div><h3>What Is AI Automation? A Plain Guide for Business Owners</h3><span class="go">Read the guide</span></div></a><a class="card reveal" href="blog/hire-web-agency-pakistan/">
+<div class="thumb"><img src="assets/blog/hire-web-agency-pakistan.jpg" alt="How to Hire a Web Agency in Pakistan Without Getting Burned" loading="lazy"></div>
+<div class="body"><div class="meta">Choosing and hiring</div><h3>How to Hire a Web Agency in Pakistan Without Getting Burned</h3><span class="go">Read the guide</span></div></a></div>
+<p class="more reveal"><a class="btn navy" href="blog/">Read the blog</a></p>
+</div></section>
+<section class="faq" id="faq"><div class="wrap">
+<h2 class="reveal">Questions, answered</h2>
+<p class="lead reveal">Everything you need to know before we start building together.</p>
+<div style="margin-top:42px"><div class="faq-item reveal open">
+<button aria-expanded="true">How much does a website cost?<span class="plus">−</span></button>
+<div class="ans">A complete business website starts at $499 one-time. If you prefer to spread the cost, our monthly plan is $89 per month with no large upfront payment. Your exact quote depends on pages and features, and we confirm it before any work starts.</div></div><div class="faq-item reveal">
+<button aria-expanded="false">How long does a project take?<span class="plus">+</span></button>
+<div class="ans">Most business websites are ready within two to four weeks. Online stores and custom software take longer, and we give you a clear timeline before we begin.</div></div><div class="faq-item reveal">
+<button aria-expanded="false">Do you work with clients outside Pakistan?<span class="plus">+</span></button>
+<div class="ans">Yes. ABIZ Global Services works with businesses in the USA, UK and beyond. Everything runs over chat, email and recorded video updates, so time zones are never a problem.</div></div><div class="faq-item reveal">
+<button aria-expanded="false">Can you redesign my existing website?<span class="plus">+</span></button>
+<div class="ans">Yes. We review your current site, keep what works, and rebuild the rest so it loads faster, looks modern and turns more visitors into customers.</div></div><div class="faq-item reveal">
+<button aria-expanded="false">What support do I get after launch?<span class="plus">+</span></button>
+<div class="ans">You get launch support, training on how to manage your site, and ongoing help whenever you need changes, updates or new features.</div></div></div>
+<p class="more reveal"><a class="plain-link" href="faqs/">See all FAQs</a></p>
+</div></section>
+<section class="cta" id="contact"><div class="wrap">
+<h2 class="reveal">Let us build<br>yours<span class="cyan">.</span></h2>
+<p class="reveal">Tell us about your business and we will reply with clear next steps and an honest quote.</p>
+<a class="btn navy reveal" href="contact/">Grow My Business</a>
+<a class="mail" href="mailto:contact@abizglobalservices.com">contact@abizglobalservices.com</a>
+</div></section>
+<footer class="site-footer"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href=""><img src="assets/abiz-logo-white.png" alt="ABIZ Global Services"></a>
+<p>ABIZ Global Services designs and builds websites, online stores, apps and automation, from idea to launch.</p></div>
+<div><h4>Services</h4><ul><li><a href="services/custom-web-development/">Custom Web Development</a></li><li><a href="services/brand-identity-design/">Brand Identity Design</a></li><li><a href="services/ai-automation/">AI and Automation</a></li><li><a href="services/seo-growth/">SEO and Growth</a></li><li><a href="services/social-media-marketing/">Social Media Marketing</a></li><li><a href="services/software-app-development/">Software and App Development</a></li></ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="about/">About Us</a></li><li><a href="team/">Our Team</a></li>
+<li><a href="portfolio/">Portfolio</a></li><li><a href="blog/">Blog</a></li>
+<li><a href="faqs/">FAQs</a></li><li><a href="all-in-one-marketing-tool/">Marketing Tool</a></li></ul></div>
+<div><h4>Contact</h4><div class="foot-contact">
+<a href="mailto:contact@abizglobalservices.com">contact@abizglobalservices.com</a>
+<a href="https://wa.me/923185802098">WhatsApp +92 318 5802098</a>
+<p>Sargodha, Punjab, Pakistan</p></div></div>
+</div>
+<div class="foot-bottom"><span>© 2026 ABIZ Global Services. All rights reserved.</span>
+<span class="foot-legal"><a href="privacy-policy/">Privacy Policy</a> <a href="terms-of-service/">Terms of Service</a> <a href="terms-of-use/">Terms of Use</a> <a href="refund-cancellation-policy/">Refund and Cancellation</a></span>
+<span>Crafted by <a href="https://abizglobalservices.com" target="_blank" rel="noopener">ABIZ Global Services</a></span></div>
+</div></footer>
+<script src="site.js" defer></script>
+</body></html>
